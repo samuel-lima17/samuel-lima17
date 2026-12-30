@@ -5,18 +5,18 @@ Estou migrando da Mecatrônica para o desenvolvimento **back-end**. Estudo Anál
 ## Tecnologias
 
 <p>
-<img src="icones/Python-Dark.svg" width="48" alt="Python" title="Python">
-<img src="icones/NodeJS-Dark.svg" width="48" alt="Node.js" title="Node.js">
-<img src="icones/ExpressJS-Dark.svg" width="48" alt="Express" title="Express">
-<img src="icones/PostgreSQL-Dark.svg" width="48" alt="PostgreSQL" title="PostgreSQL">
-<img src="icones/Supabase-Dark.svg" width="48" alt="Supabase" title="Supabase">
-<img src="icones/SQLite.svg" width="48" alt="SQLite" title="SQLite">
-<img src="icones/JavaScript.svg" width="48" alt="JavaScript" title="JavaScript">
-<img src="icones/React-Dark.svg" width="48" alt="React" title="React">
-<img src="icones/Vite-Dark.svg" width="48" alt="Vite" title="Vite">
-<img src="icones/TailwindCSS-Dark.svg" width="48" alt="Tailwind CSS" title="Tailwind CSS">
-<img src="icones/Git.svg" width="48" alt="Git" title="Git">
-<img src="icones/Github-Dark.svg" width="48" alt="GitHub" title="GitHub">
+<img src="Python-Dark.svg" width="48" alt="Python" title="Python">
+<img src="NodeJS-Dark.svg" width="48" alt="Node.js" title="Node.js">
+<img src="ExpressJS-Dark.svg" width="48" alt="Express" title="Express">
+<img src="PostgreSQL-Dark.svg" width="48" alt="PostgreSQL" title="PostgreSQL">
+<img src="Supabase-Dark.svg" width="48" alt="Supabase" title="Supabase">
+<img src="SQLite.svg" width="48" alt="SQLite" title="SQLite">
+<img src="JavaScript.svg" width="48" alt="JavaScript" title="JavaScript">
+<img src="React-Dark.svg" width="48" alt="React" title="React">
+<img src="Vite-Dark.svg" width="48" alt="Vite" title="Vite">
+<img src="TailwindCSS-Dark.svg" width="48" alt="Tailwind CSS" title="Tailwind CSS">
+<img src="Git.svg" width="48" alt="Git" title="Git">
+<img src="Github-Dark.svg" width="48" alt="GitHub" title="GitHub">
 </p>
 
 ## Projeto em destaque
@@ -31,7 +31,7 @@ Aplicação desktop que monitora e comanda uma estação automática de furaçã
 - Reconecta sozinho quando a comunicação cai
 - Tem modo simulado, para testar sem a máquina
 
-<img src="icones/Python-Dark.svg" width="28" alt="Python" title="Python">
+<img src="Python-Dark.svg" width="28" alt="Python" title="Python">
 
 <br clear="both">
 
@@ -45,11 +45,11 @@ Aplicação desktop que monitora e comanda uma estação automática de furaçã
 
 Plataforma de leitura com acervo de livros, leitor de PDF e EPUB, metas, ranking e quiz. Projeto em equipe.
 
-<img src="icones/React-Dark.svg" width="28" alt="React" title="React">
-<img src="icones/Vite-Dark.svg" width="28" alt="Vite" title="Vite">
-<img src="icones/Supabase-Dark.svg" width="28" alt="Supabase" title="Supabase">
-<img src="icones/PostgreSQL-Dark.svg" width="28" alt="PostgreSQL" title="PostgreSQL">
-<img src="icones/TailwindCSS-Dark.svg" width="28" alt="Tailwind CSS" title="Tailwind CSS">
+<img src="React-Dark.svg" width="28" alt="React" title="React">
+<img src="Vite-Dark.svg" width="28" alt="Vite" title="Vite">
+<img src="Supabase-Dark.svg" width="28" alt="Supabase" title="Supabase">
+<img src="PostgreSQL-Dark.svg" width="28" alt="PostgreSQL" title="PostgreSQL">
+<img src="TailwindCSS-Dark.svg" width="28" alt="Tailwind CSS" title="Tailwind CSS">
 
 </td>
 <td width="50%" valign="top">
@@ -58,10 +58,10 @@ Plataforma de leitura com acervo de livros, leitor de PDF e EPUB, metas, ranking
 
 Painel que simula o monitoramento de links de rede e de uma frota de veículos, com API REST própria.
 
-<img src="icones/NodeJS-Dark.svg" width="28" alt="Node.js" title="Node.js">
-<img src="icones/ExpressJS-Dark.svg" width="28" alt="Express" title="Express">
-<img src="icones/SQLite.svg" width="28" alt="SQLite" title="SQLite">
-<img src="icones/React-Dark.svg" width="28" alt="React" title="React">
+<img src="NodeJS-Dark.svg" width="28" alt="Node.js" title="Node.js">
+<img src="ExpressJS-Dark.svg" width="28" alt="Express" title="Express">
+<img src="SQLite.svg" width="28" alt="SQLite" title="SQLite">
+<img src="React-Dark.svg" width="28" alt="React" title="React">
 
 </td>
 </tr>

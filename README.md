@@ -1,6 +1,6 @@
 <img src="banner.svg" width="100%" alt="Samuel Siqueira: desenvolvedor back-end em formação, da Mecatrônica para o software">
 
-Estou migrando da Mecatrônica para o desenvolvimento **back-end**. Estudo Análise e Desenvolvimento de Sistemas e levo para o código minha experiência como técnico em Mecatrônica.
+ Estudo Análise e Desenvolvimento de Sistemas e levo para o código minha experiência como técnico em Mecatrônica.
 
 ## Tecnologias
 
